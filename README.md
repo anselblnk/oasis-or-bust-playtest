@@ -2,7 +2,7 @@
 
 A bathtub, a desert, and one last shot at the oasis. Smash your way across the dunes, refill your tub, and look back at what grows in your wake.
 
-**[Download the free Windows playtest · v1.6.0 · x64](https://github.com/anselblnk/oasis-or-bust-playtest/releases/download/v1.6.0/Oasis-or-Bust-1.6.0-Windows-x64.zip)** &nbsp; · &nbsp; [Release notes](https://github.com/anselblnk/oasis-or-bust-playtest/releases/tag/v1.6.0)
+**[Download the free Windows playtest · v1.7.0 · x64](https://github.com/anselblnk/oasis-or-bust-playtest/releases/download/v1.7.0/Oasis-or-Bust-1.7.0-Windows-x64.zip)** &nbsp; · &nbsp; [Release notes](https://github.com/anselblnk/oasis-or-bust-playtest/releases/tag/v1.7.0)
 
 Extract the entire ZIP and run **Oasis or Bust.exe**. Keep both DLLs in the same folder. You can play without a Steam or GitHub account.
 
@@ -15,7 +15,7 @@ The game autosaves to the selected file. Pick an empty file to replay the openin
 
 ## 한국어
 
-**[무료 플레이테스트 다운로드 · v1.6.0 · Windows 64비트](https://github.com/anselblnk/oasis-or-bust-playtest/releases/download/v1.6.0/Oasis-or-Bust-1.6.0-Windows-x64.zip)**
+**[무료 플레이테스트 다운로드 · v1.7.0 · Windows 64비트](https://github.com/anselblnk/oasis-or-bust-playtest/releases/download/v1.7.0/Oasis-or-Bust-1.7.0-Windows-x64.zip)**
 
 ZIP 전체를 압축 해제하고 **Oasis or Bust.exe**를 실행하세요. DLL 두 개는 실행 파일과 같은 폴더에 두세요. Steam이나 GitHub 계정 없이 플레이할 수 있습니다. 첫 화면의 **Settings → Language · 언어 → 한국어**에서 언어를 바꿀 수 있습니다.
 
