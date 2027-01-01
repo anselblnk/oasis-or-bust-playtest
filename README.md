@@ -2,7 +2,7 @@
 
 Slide down the dunes in a bathtub and turn six deserts into a garden. Every ride leaves a trail of flowers. How far can you make it before your water runs out?
 
-**[Download the free Windows playtest · v1.8.1 · x64](https://github.com/anselblnk/oasis-or-bust-playtest/releases/download/v1.8.1/Oasis-or-Bust-1.8.1-Windows-x64.zip)** &nbsp; · &nbsp; [Release notes](https://github.com/anselblnk/oasis-or-bust-playtest/releases/tag/v1.8.1)
+**[Download the free Windows playtest · v1.8.2 · x64](https://github.com/anselblnk/oasis-or-bust-playtest/releases/download/v1.8.2/Oasis-or-Bust-1.8.2-Windows-x64.zip)** &nbsp; · &nbsp; [Release notes](https://github.com/anselblnk/oasis-or-bust-playtest/releases/tag/v1.8.2)
 
 Extract the entire ZIP and run **Oasis or Bust.exe**. Keep both DLLs in the same folder. You can play without a Steam or GitHub account.
 
@@ -10,13 +10,14 @@ Extract the entire ZIP and run **Oasis or Bust.exe**. Keep both DLLs in the same
 2. Once the steering guide is ready, press **A / D** or **← / →** to steer toward the oasis.
 3. Turn onto **fresh sand** to grow flowers and earn gold. Take your **old trail** to save water.
 4. Follow **blue beams** to find water. A **purple beam** marks an item bubble that activates on contact.
-5. At camp, light a star and press **Space** to draw cards. Choose one for your next ride.
+5. At camp, light a star. Press **Space** to draw cards and choose one for your next ride.
+6. When Mort lights up the four guiding stars, click one or use **← / →** and **Enter**. You can switch at camp for free.
 
-You can keep playing a 1.8.0 save. The five save slots for 1.8 are separate from 1.7 and earlier versions. See **Play-Guide.txt** in the ZIP for more controls.
+You can keep playing your 1.8.0 and 1.8.1 saves. The five save slots for 1.8 are separate from 1.7 and earlier versions. See **Play-Guide.txt** in the ZIP for more controls.
 
 ## 한국어
 
-**[무료 플레이테스트 다운로드 · v1.8.1 · Windows 64비트](https://github.com/anselblnk/oasis-or-bust-playtest/releases/download/v1.8.1/Oasis-or-Bust-1.8.1-Windows-x64.zip)**
+**[무료 플레이테스트 다운로드 · v1.8.2 · Windows 64비트](https://github.com/anselblnk/oasis-or-bust-playtest/releases/download/v1.8.2/Oasis-or-Bust-1.8.2-Windows-x64.zip)**
 
 ZIP 전체를 압축 해제하고 **Oasis or Bust.exe**를 실행하세요. DLL 두 개는 실행 파일과 같은 폴더에 두세요. Steam이나 GitHub 계정 없이 플레이할 수 있습니다. 첫 화면의 **Settings → Language · 언어 → 한국어**에서 언어를 바꿀 수 있습니다.
 
@@ -25,8 +26,9 @@ ZIP 전체를 압축 해제하고 **Oasis or Bust.exe**를 실행하세요. DLL 
 3. **새 모래땅**에 꽃을 피우면 골드를 벌어요. **이미 피운 꽃길**을 달리면 물을 아낄 수 있어요.
 4. **파란 빛기둥**을 따라가면 물을 채울 수 있습니다. **보라색 빛기둥** 아래의 비눗방울에 닿으면 아이템이 바로 발동합니다.
 5. 야영지에서 별을 켜고 **Space**로 카드를 뽑아 다음 주행에 쓸 카드 한 장을 고르세요.
+6. 모트가 길잡이별 네 개를 비추면 하나를 클릭하거나 **← / →**와 **Enter**로 고르세요. 야영지에서 무료로 바꿀 수 있어요.
 
-1.8.0에서 하던 게임을 이어갈 수 있습니다. 1.8 버전의 자동 저장 슬롯 5개는 1.7 이하 버전과 분리됩니다. 자세한 조작법은 ZIP 안의 **Play-Guide.txt**에 있습니다.
+1.8.0과 1.8.1에서 하던 게임을 이어갈 수 있습니다. 1.8 버전의 자동 저장 슬롯 5개는 1.7 이하 버전과 분리됩니다. 자세한 조작법은 ZIP 안의 **Play-Guide.txt**에 있습니다.
 
 ## Feedback · 피드백
 
