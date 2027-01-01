@@ -2,7 +2,7 @@
 
 Slide down the dunes in a bathtub and turn six deserts into a garden. Every ride leaves a trail of flowers. How far can you make it before your water runs out?
 
-**[Download the free Windows playtest · v1.8.0 · x64](https://github.com/anselblnk/oasis-or-bust-playtest/releases/download/v1.8.0/Oasis-or-Bust-1.8.0-Windows-x64.zip)** &nbsp; · &nbsp; [Release notes](https://github.com/anselblnk/oasis-or-bust-playtest/releases/tag/v1.8.0)
+**[Download the free Windows playtest · v1.8.1 · x64](https://github.com/anselblnk/oasis-or-bust-playtest/releases/download/v1.8.1/Oasis-or-Bust-1.8.1-Windows-x64.zip)** &nbsp; · &nbsp; [Release notes](https://github.com/anselblnk/oasis-or-bust-playtest/releases/tag/v1.8.1)
 
 Extract the entire ZIP and run **Oasis or Bust.exe**. Keep both DLLs in the same folder. You can play without a Steam or GitHub account.
 
@@ -12,11 +12,11 @@ Extract the entire ZIP and run **Oasis or Bust.exe**. Keep both DLLs in the same
 4. Follow **blue beams** to find water. A **purple beam** marks an item bubble that activates on contact.
 5. At camp, light a star and press **Space** to draw cards. Choose one for your next ride.
 
-This version starts fresh with five autosave slots. It keeps earlier versions’ saves separate. See **Play-Guide.txt** in the ZIP for more controls.
+You can keep playing a 1.8.0 save. The five save slots for 1.8 are separate from 1.7 and earlier versions. See **Play-Guide.txt** in the ZIP for more controls.
 
 ## 한국어
 
-**[무료 플레이테스트 다운로드 · v1.8.0 · Windows 64비트](https://github.com/anselblnk/oasis-or-bust-playtest/releases/download/v1.8.0/Oasis-or-Bust-1.8.0-Windows-x64.zip)**
+**[무료 플레이테스트 다운로드 · v1.8.1 · Windows 64비트](https://github.com/anselblnk/oasis-or-bust-playtest/releases/download/v1.8.1/Oasis-or-Bust-1.8.1-Windows-x64.zip)**
 
 ZIP 전체를 압축 해제하고 **Oasis or Bust.exe**를 실행하세요. DLL 두 개는 실행 파일과 같은 폴더에 두세요. Steam이나 GitHub 계정 없이 플레이할 수 있습니다. 첫 화면의 **Settings → Language · 언어 → 한국어**에서 언어를 바꿀 수 있습니다.
 
@@ -26,7 +26,7 @@ ZIP 전체를 압축 해제하고 **Oasis or Bust.exe**를 실행하세요. DLL 
 4. **파란 빛기둥**을 따라가면 물을 채울 수 있습니다. **보라색 빛기둥** 아래의 비눗방울에 닿으면 아이템이 바로 발동합니다.
 5. 야영지에서 별을 켜고 **Space**로 카드를 뽑아 다음 주행에 쓸 카드 한 장을 고르세요.
 
-이번 버전은 별도 저장 슬롯 5개로 새로 시작합니다. 선택한 슬롯에 자동으로 저장되고 이전 버전의 세이브는 그대로 남습니다. 자세한 조작법은 ZIP 안의 **Play-Guide.txt**에 있습니다.
+1.8.0에서 하던 게임을 이어갈 수 있습니다. 1.8 버전의 자동 저장 슬롯 5개는 1.7 이하 버전과 분리됩니다. 자세한 조작법은 ZIP 안의 **Play-Guide.txt**에 있습니다.
 
 ## Feedback · 피드백
 
